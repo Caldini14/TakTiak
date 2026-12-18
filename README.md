@@ -1,2 +1,2 @@
 # TakTiak
-App qui change la maniere de livrer
+App qui change la manière de livrer à Dakar
